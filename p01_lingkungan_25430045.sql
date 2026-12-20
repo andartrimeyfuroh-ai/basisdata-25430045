@@ -1,6 +1,9 @@
 -- p01_lingkungan_25430045.sql
 -- Password sengaja diganti penanda. JANGAN commit password asli.
-CREATE DATABASE kopma_045
+
+CREATE DATABASE IF NOT EXISTS kopma_045
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-CREATE USER 'dev_045'@'localhost' IDENTIFIED BY '<password_kerja>';
-GRANT ALL PRIVILEGES ON _045.* TO 'mhs_045'@'localhost';
+
+CREATE USER IF NOT EXISTS 'mhs_045'@'localhost' IDENTIFIED BY 'GANTI_PASSWORD';
+GRANT ALL PRIVILEGES ON kopma_045.* TO 'mhs_045'@'localhost';
+FLUSH PRIVILEGES;
